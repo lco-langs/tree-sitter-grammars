@@ -1,0 +1,12 @@
+{
+    "grammars": [{
+        "name": "loa",
+        "scope": "source.loa",
+        "path": ".",
+        "file-types": ["loa"]
+    }],
+    "metadata": {
+        "version": "0.1.0",
+        "authors": [{"name": "Loa Contributors"}]
+    }
+}
