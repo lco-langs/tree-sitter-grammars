@@ -155,7 +155,15 @@
         "required": true,
         "types": [
           {
+            "type": "for_keyword",
+            "named": true
+          },
+          {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "in_keyword",
             "named": true
           }
         ]
@@ -182,10 +190,6 @@
       "required": false,
       "types": [
         {
-          "type": "assignment",
-          "named": true
-        },
-        {
           "type": "binding",
           "named": true
         },
@@ -195,6 +199,10 @@
         },
         {
           "type": "import",
+          "named": true
+        },
+        {
+          "type": "tail",
           "named": true
         }
       ]
@@ -209,7 +217,15 @@
         "required": true,
         "types": [
           {
+            "type": "for_keyword",
+            "named": true
+          },
+          {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "in_keyword",
             "named": true
           }
         ]
@@ -459,7 +475,15 @@
         "required": true,
         "types": [
           {
+            "type": "for_keyword",
+            "named": true
+          },
+          {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "in_keyword",
             "named": true
           }
         ]
@@ -501,7 +525,15 @@
       "required": true,
       "types": [
         {
+          "type": "for_keyword",
+          "named": true
+        },
+        {
           "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "in_keyword",
           "named": true
         }
       ]
@@ -528,6 +560,48 @@
       "types": [
         {
           "type": "return_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tail",
+    "named": true,
+    "fields": {
+      "value": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "value",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "assignment",
+          "named": true
+        },
+        {
+          "type": "binding",
+          "named": true
+        },
+        {
+          "type": "function",
+          "named": true
+        },
+        {
+          "type": "import",
+          "named": true
+        },
+        {
+          "type": "tail",
           "named": true
         }
       ]
